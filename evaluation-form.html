@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluation Form - EduRate</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="min-h-screen bg-gray-50">
+        <div class="bg-white shadow-sm border-b animate-fade-in">
+            <div class="container mx-auto px-4 py-4">
+                <div class="flex justify-between items-center">
+                    <div class="flex items-center space-x-4">
+                        <button class="btn btn-ghost flex items-center space-x-2 hover-scale" onclick="navigateTo('evaluation.php')">
+                            <i class="fas fa-arrow-left"></i>
+                            <span>Back to Evaluation</span>
+                        </button>
+                        <h1 class="text-2xl font-bold text-gray-900" id="evaluationTitle">Lecturer Evaluation</h1>
+                        
+                    </div>
+                    <p class="text-lg text-gray-600" id="academicInfo"></p>
+                </div>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 py-8">
+            <div class="card max-w-3xl mx-auto">
+                <div class="card-header">
+                    <h3 class="card-title" id="lecturerInfo"></h3>
+                </div>
+                <div class="card-content">
+                    <form id="evaluationForm">
+                        <div id="questionsContainer" class="space-y-8"></div>
+                        <div class="form-group mt-8">
+                            <label for="comments">Additional Comments (Optional)</label>
+                            <textarea id="comments" name="comments"></textarea>
+                        </div>
+                        <div class="flex justify-end space-x-4 mt-8">
+                            <button type="button" class="btn btn-ghost hover-scale" onclick="navigateTo('evaluation.php')">Cancel</button>
+                            <button type="submit" class="btn btn-primary hover-scale">Submit Evaluation</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+    <script src="evaluation-form.js"></script>
+</body>
+</html>
